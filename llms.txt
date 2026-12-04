@@ -2,7 +2,12 @@
 
 > Women-owned data analytics consultant in Ann Arbor, Michigan, serving small businesses and research teams across the United States. Fixed-price Excel and Power BI dashboards, data cleaning, Python and Excel-macro report automation, and microbiome data analysis. Most projects deliver in 3–5 business days.
 
-## Packages (starting prices, USD)
+## Bundled packages (USD)
+- Starter — $299: data cleaning (up to 3 files), Excel/CSV restructuring, summary report, 5-day delivery
+- Growth — $699: Starter plus pipeline, Power BI or Excel dashboard, automated weekly/monthly reports, 30-day support
+- Custom — quoted after a free scoping call: ETL pipelines, SQL databases, advanced dashboards
+
+## Single-tool packages (starting prices, USD)
 - Data Cleanup — from $99, 2–3 days: duplicates, formats, merging spreadsheets into one validated dataset
 - Business KPI Dashboard (Excel or Power BI) — from $250, 5 days
 - Rental Property Dashboard — from $149, 3 days: income, expenses, cash flow per property
