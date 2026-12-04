@@ -1,0 +1,22 @@
+# DataNiks LLC
+
+> Women-owned data analytics consultant in Ann Arbor, Michigan, serving small businesses and research teams across the United States. Fixed-price Excel and Power BI dashboards, data cleaning, Python and Excel-macro report automation, and microbiome data analysis. Most projects deliver in 3–5 business days.
+
+## Packages (starting prices, USD)
+- Data Cleanup — from $99, 2–3 days: duplicates, formats, merging spreadsheets into one validated dataset
+- Business KPI Dashboard (Excel or Power BI) — from $250, 5 days
+- Rental Property Dashboard — from $149, 3 days: income, expenses, cash flow per property
+- Construction Job Costing Tracker — from $199, 3 days: estimate vs actual, profit per job
+- Microbiome & Biological Data Analysis — from $199, 5 days: 16S diversity, differential abundance, publication-ready figures
+- Report Automation (Python, Power Query, Excel VBA) — custom quote within 24 hours
+
+## Who we serve
+Rental property owners, contractors and trades, restaurants, retail and e-commerce, healthcare practices, service businesses, researchers and labs.
+
+## Pages
+- [Home](https://www.dataniks.com/): overview, packages and FAQ
+- [Services](https://www.dataniks.com/DataNiks-services.html): service details
+- [Case studies](https://www.dataniks.com/DataNiks-cases.html): example projects
+- [Process](https://www.dataniks.com/DataNiks-process.html): how a project works
+- [Free 2-minute data check](https://www.dataniks.com/DataNiks-data-check.html)
+- [Contact / book a free 30-minute consultation](https://www.dataniks.com/DataNiks-contact.html)
